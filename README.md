@@ -1,5 +1,7 @@
 # portfolio
 
+**Live:** <https://chaudharyvivek1.github.io/portfolio/> — static export of this Next.js site (`docs/`, built with `next build` and `output: 'export'`).
+
 Personal portfolio site for **Vivek Chaudhary** - Next.js / frontend developer, Ahmedabad.
 
 Built with Next.js 14 (App Router), React 18 and Tailwind CSS.
